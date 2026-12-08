@@ -1,0 +1,4 @@
+requests>=2.28
+matplotlib>=3.6
+# opcional, só para --rascunho (Outlook no Windows):
+# pywin32

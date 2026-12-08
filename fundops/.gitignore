@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Dados gerados pelo demo (recriados com `fundops demo`)
+dados_demo/
+
+# Nunca versionar dados reais ou credenciais
+*.db
+*.sqlite3
+*.xlsx
+*.xlsm
+.env
