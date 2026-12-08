@@ -1,0 +1,2 @@
+# Bernardoakira
+Repositorio trabalho
